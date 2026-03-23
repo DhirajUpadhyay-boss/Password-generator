@@ -35,15 +35,7 @@ Generate strong, customizable passwords instantly with a clean and responsive in
 
 More customization options and UI improvements coming soon.
 
----
+---<img src="https://cdn.phototourl.com/free/2026-03-23-01843980-cf09-4b2b-ad0c-07f05871f042.png" alt="Landing-Page" width="800">
 
-## 🖥️ How PassGen Looks on Your Desktop
 
-> *(Add a screenshot here)*
-<img src="https://img.sanishtech.com/u/d0cc419e6990aa140a967c11a32d4868.png" alt="Landing-Page" width="800">
----
 
-## 👤 Author
-
-**Dhiraj Upadhyay**
-GitHub: [@DhirajUpadhyay-boss](https://github.com/DhirajUpadhyay-boss)
